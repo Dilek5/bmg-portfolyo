@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dilek Bebek | İletişim</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Dilek Bebek</a>
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="about.html">Hakkımda</a></li>
+        <li><a href="projects.html">Projelerim</a></li>
+        <li><a href="contact.html" aria-current="page">İletişim</a></li>
+      </ul>
+    </nav>
+
+    <main class="container">
+      <h1 class="page-title">İletişim</h1>
+      <p class="page-subtitle">Mesaj bırakmak için formu doldurabilirsin:</p>
+
+      <div
+        class="contact-split"
+        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; align-items: start;"
+      >
+        <aside
+          class="contact-side-card"
+          style="background: linear-gradient(160deg, #fff7fa 0%, #fce8f0 100%); border: 1px solid #f0cad9; border-radius: 20px; padding: 1.5rem; box-shadow: 0 10px 24px rgba(180, 90, 125, 0.08);"
+        >
+          <span
+            style="display: inline-block; font-size: 0.78rem; font-weight: 600; color: #9e476a; background: #ffffff; border: 1px solid #f0cad9; border-radius: 999px; padding: 0.25rem 0.75rem; margin-bottom: 0.75rem;"
+          >
+            Doğrudan İletişim
+          </span>
+          <h2 style="margin: 0 0 0.4rem; font-size: 1.3rem; color: #4a2334;">Bana Ulaş</h2>
+          <p style="margin: 0 0 1.2rem; font-size: 0.9rem; color: #6e4858;">
+            Sorular veya iş birlikleri için aşağıdaki bilgilerden ulaşabilirsin.
+          </p>
+
+          <div style="display: flex; flex-direction: column; gap: 0.85rem;">
+            <div style="background: rgba(255, 255, 255, 0.85); border: 1px solid #f3d5e1; border-radius: 14px; padding: 0.8rem 0.95rem;">
+              <small style="display: block; font-size: 0.76rem; color: #8b5b6e;">E-posta</small>
+              <a href="mailto:dilekbebek07@gmail.com" style="color: #3d1d2b; font-weight: 600; text-decoration: none; word-break: break-word;">
+                dilekbebek07@gmail.com
+              </a>
+            </div>
+
+            <div style="background: rgba(255, 255, 255, 0.85); border: 1px solid #f3d5e1; border-radius: 14px; padding: 0.8rem 0.95rem;">
+              <small style="display: block; font-size: 0.76rem; color: #8b5b6e;">Telefon</small>
+              <a href="tel:+905538797174" style="color: #3d1d2b; font-weight: 600; text-decoration: none;">
+                +90 553 879 71 74
+              </a>
+            </div>
+
+            <div style="background: rgba(255, 255, 255, 0.85); border: 1px solid #f3d5e1; border-radius: 14px; padding: 0.8rem 0.95rem;">
+              <small style="display: block; font-size: 0.76rem; color: #8b5b6e;">Konum</small>
+              <span style="color: #3d1d2b; font-weight: 600;">Mersin / Türkiye</span>
+            </div>
+          </div>
+        </aside>
+
+        <form id="contactForm" class="form-box">
+          <div id="alertBox" class="alert-message"></div>
+
+          <div class="form-group">
+            <label for="name">Ad Soyad</label>
+            <input type="text" id="name" placeholder="Adın ve soyadın" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-posta</label>
+            <input type="email" id="email" placeholder="ornek@eposta.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mesaj</label>
+            <textarea id="message" rows="5" placeholder="Mesajını yaz..."></textarea>
+          </div>
+
+          <button type="submit">Gönder</button>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Dilek Bebek. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
